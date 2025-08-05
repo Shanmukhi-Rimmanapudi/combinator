@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Combinators Example</title>
+  <style>
+    .weird > p {
+      color: blue;
+      background-color: cadetblue;
+    }
+      .weird span {
+      color: red;
+      background-color: antiquewhite;
+    }
+      article ~ p {
+      color: rgb(212, 255, 0);
+      background-color: bisque;
+    }
+      p + span {
+      color: purple;
+      background-color: aqua;
+    }
+      div > p {
+      color: rgb(225, 27, 172);
+      background-color: burlywood;
+    }
+      div ~ p {
+      color: orange;
+      background-color: crimson;
+    }
+      article > p {
+      color: rgb(162, 182, 231);
+      background-color: cyan;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="outer">
+    <div class="middle">
+      <article class="weird">
+        <p>Paragraph 1</p>
+        <span>Span in article</span>
+      </article>
+
+      <p>Paragraph 2</p>
+      <span>Span in middle</span>
+
+      <div>
+        <p>Nested Paragraph 3</p>
+      </div>
+    </div>
+
+    <p>Paragraph 4</p>
+    <span>Span in outer</span>
+  </section>
+
+  <article>
+    <p>Paragraph 5</p>
+  </article>
+
+  <p>Paragraph 6</p>
+
+</body>
+</html>
